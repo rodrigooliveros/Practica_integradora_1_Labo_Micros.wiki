@@ -25,11 +25,16 @@ El objetivo de esta practica es evaluar los conocimientos adquiridos en las prac
 
 4.- Se utilizo un Led(PINC4) para medir el tiempo de la cuenta y corroborar que si cambia cada 1 segundo.
  
+## Diagrama de conexiones del 74LS47
+![images](https://user-images.githubusercontent.com/99905630/160502673-657e8fc7-a969-4370-85d5-0e15c5e5c327.png)
+
 ## Esquemático de conexiones de AVR en Arduino UNO
 ![image](https://user-images.githubusercontent.com/99905630/157745635-46700426-239b-418b-854c-34c0c7843ab3.png)
 
 ## Esquemático de conexiones en físico
+![20220324_172547](https://user-images.githubusercontent.com/99905630/160502508-c3853ff9-522b-4a41-bb23-032c7852d448.jpg)
 
+![20220324_172604](https://user-images.githubusercontent.com/99905630/160502550-9adc67d3-eb80-4cb4-83ff-983e4c5ac96d.jpg)
 
 
 ## Medición de tiempo del temporizador en el PINC4.
@@ -37,8 +42,9 @@ El objetivo de esta practica es evaluar los conocimientos adquiridos en las prac
 
 ## Preguntas y resultados
 * ¿Cómo garantizas que los retardos son de aproximadamente 1 segundo?
+Esto se garantiza ya que utilizamos el PINC4 para poner un led que parpadee cada vez que los displays de 7 segmentos cambien su valor y muestren como disminuye la cuenta del temporizador, de este modo haciendo uso del osciloscopio podremos saber cada cuanto cambia la cuenta, algo similar a lo que hicimos en la practica 2 para determinar la velocidad de los conteos.
 
 * Presenta el diagrama de flujo del programa desarrollado
 
 ## Video
-
+https://www.youtube.com/watch?v=gX4I65nZq7M 
